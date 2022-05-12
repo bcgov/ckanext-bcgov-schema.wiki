@@ -4,4 +4,4 @@ Welcome to the ckanext-bcgov-schema - the schema for the [BC Data Catalogue](htt
 ***
 
 Pages:
-* [Changelog](./Changelog)
+* [Changelog](https://github.com/bcgov/ckanext-bcgov-schema/blob/master/pages/changelog_schema.md)
